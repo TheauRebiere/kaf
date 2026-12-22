@@ -10,6 +10,8 @@ code,marque,gamme,nom
 7630428719395,Nespresso,Original,Ispirazione Firenze Arpeggio
 7630428719715,Nespresso,Original,Ispirazione Firenze Arpeggio
 7630585383545,Nespresso,Original,Ispirazione Firenze Arpeggio
+7630585328089,Nespresso,Original,Ispirazione Italiana Arpeggio Extra
+7630054475603,Nespresso,Original,Ispirazione Roma
 7630054475665,Nespresso,Original,Ispirazione Roma
 7630428720469,Nespresso,Original,Ispirazione Roma
 7630039685614,Nespresso,Original,Ispirazione Palermo Kazaar
@@ -17,46 +19,118 @@ code,marque,gamme,nom
 7630047676086,Nespresso,Original,Ispirazione Napoli
 7630428718312,Nespresso,Original,Ispirazione Napoli
 7630428718336,Nespresso,Original,Ispirazione Napoli
+7630047677748,Nespresso,Original,Ispirazione Venezia
 7630585384160,Nespresso,Original,Ispirazione Venezia
 7630039685416,Nespresso,Original,Ispirazione Genova Livanto
 7630428720070,Nespresso,Original,Ispirazione Genova Livanto
+0810512317172,Nespresso,Original,Volluto
+7630054493331,Nespresso,Original,Volluto
 7630054493614,Nespresso,Original,Volluto
+7630585377742,Nespresso,Original,Volluto
+7630751781779,Nespresso,Original,Volluto
+7630751781793,Nespresso,Original,Volluto
 7630751781939,Nespresso,Original,Volluto
+7640140333434,Nespresso,Original,Volluto
+7640140337272,Nespresso,Original,Volluto
 7630054493652,Nespresso,Original,Cosi
 7630054493812,Nespresso,Original,Capriccio
 7630054493935,Nespresso,Original,Capriccio
+7630099285526,Nespresso,Original,Capriccio
+7640140337173,Nespresso,Original,Capriccio
+7640156771213,Nespresso,Original,Capriccio
 7630039695521,Nespresso,Original,Master Origins Ethiopia
+7630477843072,Nespresso,Original,Master Origins Ethiopia
 7630585382982,Nespresso,Original,Master Origins Ethiopia
 7630039695620,Nespresso,Original,Master Origins Colombia
 7630585383958,Nespresso,Original,Master Origins Colombia
 7630311550050,Nespresso,Original,Master Origins Indonesia
 7630585382746,Nespresso,Original,Master Origins India
+7630585383224,Nespresso,Original,Master Origins India
 7630039695347,Nespresso,Original,Master Origins Nicaragua
+7630477886062,Nespresso,Original,Master Origins Peru Organic
+7640145298837,Nespresso,Original,Espresso Forte
+7630039615741,Nespresso,Original,Espresso Leggero
 7630039687144,Nespresso,Original,Espresso Leggero
 7630311538232,Nespresso,Original,Espresso Leggero
+7640145298899,Nespresso,Original,Espresso Leggero
+7630054494116,Nespresso,Original,Shanghai Lungo
 7630054494154,Nespresso,Original,Shanghai Lungo
+7630054494215,Nespresso,Original,Shanghai Lungo
+7870054494154,Nespresso,Original,Shanghai Lungo
+7630054494314,Nespresso,Original,Stockholm Fortissio Lungo
+7630428721664,Nespresso,Original,Buenos Aires Lungo
+7630477801836,Nespresso,Original,Buenos Aires Lungo
 7630585384641,Nespresso,Original,Buenos Aires Lungo
 7630585383309,Nespresso,Original,Cape Town Envivo Lungo
+7630054493973,Nespresso,Original,Tokyo Vivalto Lungo
+7630054494031,Nespresso,Original,Tokyo Vivalto Lungo
 7630099203315,Nespresso,Original,Tokyo Vivalto Lungo
+7630039695002,Nespresso,Original,Barista Creations Scuro
 7630047675867,Nespresso,Original,Barista Creations Chiaro
 7630047675768,Nespresso,Original,Barista Creations Corto
+7630311542765,Nespresso,Original,Barista Creations Corto
+7630585378527,Nespresso,Original,Barista Creations Corto
 7630585312422,Nespresso,Original,Barista Creations Bianco Piccolo
+7630585317472,Nespresso,Original,Barista Creations Bianco Doppio
+7630311506156,Nespresso,Original,Caramello
 7630585370859,Nespresso,Original,Caramello
 7630039686598,Nespresso,Original,Ispirazione Ristretto Italiano Decaffeinato
 7630054475481,Nespresso,Original,Ispirazione Ristretto Italiano Decaffeinato
+7630030359521,Nespresso,Original,Volluto Decaffeinato
 7630054493492,Nespresso,Original,Volluto Decaffeinato
+7630039677848,Nespresso,Vertuo,Melozio
+7630047607936,Nespresso,Vertuo,Melozio
 7630047653032,Nespresso,Vertuo,Melozio
+7630311590803,Nespresso,Vertuo,Melozio
 7630585325705,Nespresso,Vertuo,Melozio
+7630047607912,Nespresso,Vertuo,Odacio
+7630039677923,Nespresso,Vertuo,Stormio
+7630100807266,Nespresso,Vertuo,Stormio
+7630311501663,Nespresso,Vertuo,Stormio
+7630428711955,Nespresso,Vertuo,Stormio
+7630585327907,Nespresso,Vertuo,Stormio
+7613038651125,Nespresso,Vertuo,Intenso
+7630311501885,Nespresso,Vertuo,Intenso
+7630311590308,Nespresso,Vertuo,Intenso
+7630585327242,Nespresso,Vertuo,Intenso
 7630585327402,Nespresso,Vertuo,Intenso
+7630311500444,Nespresso,Vertuo,Arondio
 0039978002181,Nespresso,Vertuo,Solelio
+7630047653117,Nespresso,Vertuo,Solelio
+7630311500680,Nespresso,Vertuo,Solelio
+7630428712495,Nespresso,Vertuo,Solelio
+7630311501151,Nespresso,Vertuo,Inizio
 7630585316949,Nespresso,Vertuo,Inizio
+0640581309057,Nespresso,Vertuo,Altissio
+7630047652677,Nespresso,Vertuo,Altissio
+7630428704759,Nespresso,Vertuo,Altissio
+7630428704773,Nespresso,Vertuo,Altissio
+7630428704896,Nespresso,Vertuo,Altissio
+7630585326030,Nespresso,Vertuo,Altissio
 7630585326054,Nespresso,Vertuo,Altissio
+7630311502363,Nespresso,Vertuo,Diavolitto
+7630428705220,Nespresso,Vertuo,Diavolitto
+7630047607196,Nespresso,Vertuo,Voltesso
+7630311502486,Nespresso,Vertuo,Voltesso
+7630428705053,Nespresso,Vertuo,Voltesso
+7630585326320,Nespresso,Vertuo,Voltesso
+7630047608131,Nespresso,Vertuo,Double Espresso Chiaro
 7630047652875,Nespresso,Vertuo,Double Espresso Chiaro
+7630585331959,Nespresso,Vertuo,Double Espresso Chiaro
+7630585331973,Nespresso,Vertuo,Double Espresso Chiaro
 7630047652899,Nespresso,Vertuo,Double Espresso Scuro
 7630428705534,Nespresso,Vertuo,Double Espresso Scuro
+7630585333526,Nespresso,Vertuo,Double Espresso Scuro
+7630585325064,Nespresso,Vertuo,Bianco Forte
+7630047685194,Nespresso,Vertuo,Bianco Leggero
+7630585320700,Nespresso,Vertuo,Ice Leggero
 7630751791945,Nespresso,Vertuo,Golden Caramel
 7630751792027,Nespresso,Vertuo,Golden Caramel
-0871100070509,L'Or Espresso,Compatible Nespresso,Ristretto
+7630428712815,Nespresso,Vertuo,Melozio Decaffeinato
+7630311503087,Nespresso,Vertuo,Altissio Decaffeinato
+7630311503100,Nespresso,Vertuo,Altissio Decaffeinato
+7630428726195,Nespresso,Vertuo,Altissio Decaffeinato
+7630428726317,Nespresso,Vertuo,Altissio Decaffeinato
 8711000360576,L'Or Espresso,Compatible Nespresso,Ristretto
 8711000547342,L'Or Espresso,Compatible Nespresso,Ristretto
 8711000550755,L'Or Espresso,Compatible Nespresso,Ristretto
@@ -69,18 +143,17 @@ code,marque,gamme,nom
 8711000547311,L'Or Espresso,Compatible Nespresso,Forza
 8711000705032,L'Or Espresso,Compatible Nespresso,Forza
 8711000360521,L'Or Espresso,Compatible Nespresso,Supremo
-0871100070516,L'Or Espresso,Compatible Nespresso,Splendente
+8711000547403,L'Or Espresso,Compatible Nespresso,Supremo
 8711000360491,L'Or Espresso,Compatible Nespresso,Splendente
 8711000362532,L'Or Espresso,Compatible Nespresso,Splendente
-0871100070500,L'Or Espresso,Compatible Nespresso,Delizioso
 8711000360477,L'Or Espresso,Compatible Nespresso,Delizioso
 8711000547281,L'Or Espresso,Compatible Nespresso,Delizioso
 8711000705001,L'Or Espresso,Compatible Nespresso,Delizioso
 8711000357507,L'Or Espresso,Compatible Nespresso,Fortissimo
+8711000573501,L'Or Espresso,Compatible Nespresso,Brazil
 8711000360620,L'Or Espresso,Compatible Nespresso,Papua New Guinea
 8711000360569,L'Or Espresso,Compatible Nespresso,Lungo Profondo
 3228470034166,L'Or Espresso,Compatible Nespresso,Lungo Elegante
-0871100036054,L'Or Espresso,Compatible Nespresso,Lungo Mattinata
 8711000360545,L'Or Espresso,Compatible Nespresso,Lungo Mattinata
 8711000450536,L'Or Espresso,Compatible Nespresso,Lungo Mattinata
 8711000680599,L'Or Espresso,Compatible Nespresso,Lungo Mattinata
@@ -92,18 +165,30 @@ code,marque,gamme,nom
 8711000488188,L'Or Espresso,Compatible Nespresso,Chocolat
 8711000390955,L'Or Barista,Double espresso,Lungo
 8000070059337,Carte Noire,Compatible Nespresso,Espresso Classique
+8000070200647,Carte Noire,Compatible Nespresso,Espresso Classique
+8000070028647,Carte Noire,Compatible Nespresso,Espresso Intense
+8000070059122,Carte Noire,Compatible Nespresso,Espresso Intense
 8000070059313,Carte Noire,Compatible Nespresso,Espresso Intense
+8000070200609,Carte Noire,Compatible Nespresso,Espresso Intense
 8000070059375,Carte Noire,Compatible Nespresso,Espresso Puissant
+8000070200623,Carte Noire,Compatible Nespresso,Espresso Puissant
+8000070200661,Carte Noire,Compatible Nespresso,Espresso Corsé
 8000070200869,Carte Noire,Compatible Nespresso,Espresso Colombie
 8000070059399,Carte Noire,Compatible Nespresso,Espresso Bio
+8000070059214,Carte Noire,Compatible Nespresso,Lungo Classique
 8000070059498,Carte Noire,Compatible Nespresso,Lungo Classique
 7622210169143,Carte Noire,Compatible Nespresso,Espresso Décaféiné
 7617014191889,Café Royal,Compatible Nespresso,Espresso
 7617014191469,Café Royal,Compatible Nespresso,Ristretto
 7617014191865,Café Royal,Compatible Nespresso,Lungo
+7617014187431,Café Royal,Compatible Nespresso,Lungo Forte
+7617014191742,Café Royal,Compatible Nespresso,Bio Lungo
+7617014191681,Café Royal,Compatible Nespresso,Vanille
+7617014161431,Café Royal,Compatible Nespresso,Caramel
 7613036961622,Starbucks,Nespresso Original,Espresso Roast
 7613287414236,Starbucks,Nespresso Original,Espresso Roast
 7613036961561,Starbucks,Nespresso Original,Blonde Espresso Roast
+7613287417657,Starbucks,Nespresso Original,Blonde Espresso Roast
 7613287417817,Starbucks,Nespresso Original,Blonde Espresso Roast
 7613036961769,Starbucks,Nespresso Original,Pike Place Roast
 7613036961684,Starbucks,Nespresso Original,Single-Origin Colombia
@@ -122,33 +207,63 @@ code,marque,gamme,nom
 8445290869630,Nescafé Dolce Gusto,Dolce Gusto,Espresso Barista
 8445290871923,Nescafé Dolce Gusto,Dolce Gusto,Lungo
 8445290872036,Nescafé Dolce Gusto,Dolce Gusto,Lungo
+7613032743352,Nescafé Dolce Gusto,Dolce Gusto,Americano
+7613034389381,Nescafé Dolce Gusto,Dolce Gusto,Grande
 8445290446282,Nescafé Dolce Gusto,Dolce Gusto,Grande
+8445290455642,Nescafé Dolce Gusto,Dolce Gusto,Grande
+8445290456410,Nescafé Dolce Gusto,Dolce Gusto,Grande
 8445290448644,Nescafé Dolce Gusto,Dolce Gusto,Grande Intenso
+8445290448682,Nescafé Dolce Gusto,Dolce Gusto,Grande Intenso
 7613033174667,Nescafé Dolce Gusto,Dolce Gusto,Café au Lait
+7613033965791,Nescafé Dolce Gusto,Dolce Gusto,Café au Lait
+7613034365774,Nescafé Dolce Gusto,Dolce Gusto,Café au Lait
+7613036455350,Nescafé Dolce Gusto,Dolce Gusto,Café au Lait
 7613036271868,Nescafé Dolce Gusto,Dolce Gusto,Cappuccino
 7613036303033,Nescafé Dolce Gusto,Dolce Gusto,Cappuccino
+5011546498386,Nescafé Dolce Gusto,Dolce Gusto,Latte Macchiato
+7613037498141,Nescafé Dolce Gusto,Dolce Gusto,Latte Macchiato
 7613037512731,Nescafé Dolce Gusto,Dolce Gusto,Latte Macchiato
+7613036407717,Nescafé Dolce Gusto,Dolce Gusto,Flat White
+7613036596251,Nescafé Dolce Gusto,Dolce Gusto,Flat White
 7613032396350,Nescafé Dolce Gusto,Dolce Gusto,Cortado Espresso Macchiato
+7613034374264,Nescafé Dolce Gusto,Dolce Gusto,Cortado Espresso Macchiato
+7891000421420,Nescafé Dolce Gusto,Dolce Gusto,Cortado Espresso Macchiato
 7613037788228,Nescafé Dolce Gusto,Dolce Gusto,Latte Macchiato Caramel
+7613033693427,Nescafé Dolce Gusto,Dolce Gusto,Chococino
 7613035690639,Nescafé Dolce Gusto,Dolce Gusto,Chococino
+7613035690660,Nescafé Dolce Gusto,Dolce Gusto,Chococino
+7891000405994,Nescafé Dolce Gusto,Dolce Gusto,Chococino
 7613031794331,Nescafé Dolce Gusto,Dolce Gusto,Lungo Décaféiné
 7613039854327,Starbucks,Dolce Gusto,Caffè Latte
 7613036943673,Starbucks,Dolce Gusto,Cappuccino
+7613036955164,Starbucks,Dolce Gusto,Cappuccino
 7613036942683,Starbucks,Dolce Gusto,Latte Macchiato
 7613036943765,Starbucks,Dolce Gusto,Caramel Macchiato
 7613036943826,Starbucks,Dolce Gusto,House Blend
 7613036939980,Starbucks,Dolce Gusto,Colombia
 3560071227593,Carrefour,Compatible Nespresso,Espresso
+3560071432454,Carrefour,Compatible Nespresso,Ristretto
 3560071436285,Carrefour,Compatible Nespresso,Lungo
 3560071432034,Carrefour,Compatible Nespresso,Décaféiné
 4056489122913,Lidl Bellarom,Compatible Nespresso,Ristretto
+4056489663867,Lidl Bellarom,Compatible Nespresso,Espresso Intense
 4056489663881,Lidl Bellarom,Compatible Nespresso,Lungo
+3350033430723,Monoprix,Compatible Nespresso,Lungo
+7630099286424,Nespresso,Original,Paris Espresso
+7630311511563,Nespresso,Original,Paris Espresso
+7630428710460,Nespresso,Original,Paris Espresso
 7630585312873,Nespresso,Original,Paris Espresso
 7630585382357,Nespresso,Original,Paris Espresso
 7630585382418,Nespresso,Original,Paris Espresso
 7630311511761,Nespresso,Original,Rio de Janeiro Espresso
+7630428710422,Nespresso,Original,Rio de Janeiro Espresso
+7630585381541,Nespresso,Original,Rio de Janeiro Espresso
+7630585371412,Nespresso,Original,Barista Creations Nocciola
 7630751706598,Nespresso,Original,Barista Creations Nocciola
+7630428732608,Nespresso,Original,Cioccolatino
 7630585371030,Nespresso,Original,Cioccolatino
+7630428701673,Nespresso,Vertuo,Orafio
+7630428701796,Nespresso,Vertuo,Orafio
 7630585326627,Nespresso,Vertuo,Orafio
 8445290815859,Starbucks,Nespresso Original,Blonde Decaf Espresso Roast
 8445291452626,Starbucks,Nespresso Original,Ristretto Shot
@@ -173,8 +288,8 @@ code,marque,gamme,nom
 8711000360606,L'Or Espresso,Compatible Nespresso,Or Rose
 8711000399750,L'Or,Tassimo,Café Long Classique
 8711000399781,L'Or,Tassimo,Café Long Classique
-8711000539798,L'Or,Tassimo,Café Long Classique
 8711000500316,L'Or,Tassimo,Café Long Classique
+8711000539798,L'Or,Tassimo,Café Long Classique
 8711000539972,L'Or,Tassimo,Café Long Intense
 8711000539491,L'Or,Tassimo,Café Long Doux
 8711000363737,L'Or,Tassimo,Lungo Profondo
@@ -185,24 +300,50 @@ code,marque,gamme,nom
 7622210011060,Carte Noire,Tassimo,Espresso Classic
 7622210011176,Carte Noire,Tassimo,Petit Déjeuner Classic
 8000070044111,Carte Noire,Compatible Nespresso,Ristretto
+0003228470006,Senseo,Dosettes,Classique
+1228076065177,Senseo,Dosettes,Classique
+2629437005907,Senseo,Dosettes,Classique
+3228470013987,Senseo,Dosettes,Classique
+3228470038621,Senseo,Dosettes,Classique
+3228470041331,Senseo,Dosettes,Classique
+3228470046435,Senseo,Dosettes,Classique
+3228470046473,Senseo,Dosettes,Classique
+3228470064002,Senseo,Dosettes,Classique
+3228470064927,Senseo,Dosettes,Classique
 3228470065177,Senseo,Dosettes,Classique
 3228470065412,Senseo,Dosettes,Classique
 8711000681947,Senseo,Dosettes,Classique
+3228210064774,Senseo,Dosettes,Corsé
+3228470038683,Senseo,Dosettes,Corsé
+3228470052764,Senseo,Dosettes,Corsé
+3228470054478,Senseo,Dosettes,Corsé
+3228470055185,Senseo,Dosettes,Corsé
+3228470064088,Senseo,Dosettes,Corsé
 3228470064774,Senseo,Dosettes,Corsé
+3228470064958,Senseo,Dosettes,Corsé
 3228470065214,Senseo,Dosettes,Corsé
 3228470065450,Senseo,Dosettes,Corsé
 8711000681978,Senseo,Dosettes,Corsé
 8711000705650,Senseo,Dosettes,Corsé
+3107834874887,Senseo,Dosettes,Doux
+3228470064040,Senseo,Dosettes,Doux
+3228470064361,Senseo,Dosettes,Doux
 3228470064804,Senseo,Dosettes,Doux
 3228470065498,Senseo,Dosettes,Doux
+3228476013042,Senseo,Dosettes,Doux
 3228470065290,Senseo,Dosettes,Décaféiné
 3228470057561,Senseo,Dosettes,Extra Long Classique XL
 8711000552223,Senseo,Dosettes,Espresso 9 Intense
 8711000552261,Senseo,Dosettes,Espresso 7 Classic
+0121121156701,Senseo,Dosettes,Brazil
+8711000476024,Senseo,Dosettes,Brazil
 8711000552247,Senseo,Dosettes,Brazil
+8711000552452,Senseo,Dosettes,Brazil
 8711000392584,Senseo,Dosettes,Vanille
 8711000392621,Senseo,Dosettes,Caramel
 8711000706145,Senseo,Dosettes,Café au Lait
+3228470038300,Senseo,Dosettes,Cappuccino Caramel
+3228470460644,Senseo,Dosettes,Cappuccino Caramel
 8711000689370,Senseo,Dosettes,Cappuccino Caramel
 8711000399217,Grand'Mère,Compatible Senseo,Classique
 8711000399255,Grand'Mère,Compatible Senseo,Corsé
@@ -218,3 +359,4 @@ code,marque,gamme,nom
 3564700863978,Marque Repère,Compatible Dolce Gusto,Espresso Intense
 3564700863985,Marque Repère,Compatible Dolce Gusto,Lungo
 3564700863961,Marque Repère,Compatible Dolce Gusto,Cappuccino
+8002200145330,Kimbo,Compatible Nespresso,Intenso
